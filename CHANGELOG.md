@@ -1,3 +1,5 @@
+# [8.0.0](https://github.com/jordanwilfry/2026-1--study--mathsec/compare/v3.0.0...v8.0.0) (2026-12-19)
+
 # [7.0.0](https://github.com/jordanwilfry/2026-1--study--mathsec/compare/v3.0.0...v7.0.0) (2026-12-05)
 
 # [6.0.0](https://github.com/jordanwilfry/2026-1--study--mathsec/compare/v3.0.0...v6.0.0) (2026-11-20)
